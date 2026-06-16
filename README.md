@@ -44,7 +44,7 @@ team1/
 
 ## 🎬 Demo en vivo
 
-- Frontend: [https://yalita.vercel.app](https://yalita.vercel.app)
+- Frontend: [https://yalita-one.vercel.app/](https://yalita-one.vercel.app/)
 - Video: [pendiente - grabar antes del demo day]
 - Contratos en Fuji:
   - ScoreRegistry: [https://testnet.snowtrace.io/address/0x<ADDRESS_1>](https://testnet.snowtrace.io/address/0x<ADDRESS_1>)
