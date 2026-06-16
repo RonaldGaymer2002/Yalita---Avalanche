@@ -91,6 +91,13 @@ Ver [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) para instrucciones completas.
 - [Guía de deployment](docs/DEPLOYMENT.md)
 - [Script del demo](docs/DEMO_SCRIPT.md)
 
+## 👥 Contribuyentes
+
+- **Ronald Augusto R** — [@RonaldGaymer2002](https://github.com/RonaldGaymer2002)
+- **Victor Murillo** — [@Vctor11180](https://github.com/Vctor11180)
+- **Mijael Mérida Alvarado** — [@jackson1939](https://github.com/jackson1939)
+- **Dax Kenji Téllez Durán** — [@DaxKenji](https://github.com/DaxKenji)
+
 ## 📄 Licencia
 
 MIT
